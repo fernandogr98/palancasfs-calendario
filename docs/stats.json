@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:01:13+01:00",
+ "updated": "2026-11-28T20:31:04+01:00",
  "next_rival": {
   "name": "EL RIO FC",
   "match_id": "245251",
@@ -825,8 +825,8 @@
     "fecha": "2026-11-28T20:30:00",
     "equipo1": "LUGAREÑOS FC",
     "equipo2": "LOS RETIRADOS F.S",
-    "goles": null,
-    "golesc": null,
+    "goles": 0,
+    "golesc": 0,
     "pabellon": "Pabellón Villa De Móstoles"
    },
    {
