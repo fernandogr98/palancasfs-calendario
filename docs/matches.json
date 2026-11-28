@@ -75,8 +75,8 @@
   "fecha": "2026-11-28T22:00:00",
   "equipo1": "PALANCAS FS",
   "equipo2": "EL RIO FC",
-  "goles": null,
-  "golesc": null,
+  "goles": 0,
+  "golesc": 0,
   "pabellon": "Pabellon Villafontana"
  },
  {
