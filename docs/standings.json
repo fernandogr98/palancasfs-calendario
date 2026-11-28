@@ -14,6 +14,19 @@
  },
  {
   "pos": 2,
+  "equipo": "REAL RIF FC",
+  "pts": 19,
+  "pj": 8,
+  "pg": 6,
+  "pe": 1,
+  "pp": 1,
+  "gf": 61,
+  "gc": 27,
+  "dg": 34,
+  "idequipo": "4300686227850"
+ },
+ {
+  "pos": 3,
   "equipo": "TELEFUNKEN 2.0",
   "pts": 19,
   "pj": 8,
@@ -24,19 +37,6 @@
   "gc": 18,
   "dg": 15,
   "idequipo": "3982051927850"
- },
- {
-  "pos": 3,
-  "equipo": "REAL RIF FC",
-  "pts": 16,
-  "pj": 7,
-  "pg": 5,
-  "pe": 1,
-  "pp": 1,
-  "gf": 50,
-  "gc": 22,
-  "dg": 28,
-  "idequipo": "4300686227850"
  },
  {
   "pos": 4,
@@ -68,13 +68,13 @@
   "pos": 6,
   "equipo": "NEW TEAM",
   "pts": 12,
-  "pj": 7,
+  "pj": 8,
   "pg": 4,
   "pe": 0,
-  "pp": 3,
-  "gf": 36,
-  "gc": 24,
-  "dg": 12,
+  "pp": 4,
+  "gf": 41,
+  "gc": 35,
+  "dg": 6,
   "idequipo": "1242228327850"
  },
  {

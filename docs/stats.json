@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:16:02+01:00",
+ "updated": "2026-11-29T00:31:05+01:00",
  "next_rival": {
   "name": "DESCANSO FC",
   "match_id": "245257",
@@ -252,6 +252,19 @@
    },
    {
     "pos": 2,
+    "equipo": "REAL RIF FC",
+    "pts": 19,
+    "pj": 8,
+    "pg": 6,
+    "pe": 1,
+    "pp": 1,
+    "gf": 61,
+    "gc": 27,
+    "dg": 34,
+    "idequipo": "4300686227850"
+   },
+   {
+    "pos": 3,
     "equipo": "TELEFUNKEN 2.0",
     "pts": 19,
     "pj": 8,
@@ -262,19 +275,6 @@
     "gc": 18,
     "dg": 15,
     "idequipo": "3982051927850"
-   },
-   {
-    "pos": 3,
-    "equipo": "REAL RIF FC",
-    "pts": 16,
-    "pj": 7,
-    "pg": 5,
-    "pe": 1,
-    "pp": 1,
-    "gf": 50,
-    "gc": 22,
-    "dg": 28,
-    "idequipo": "4300686227850"
    },
    {
     "pos": 4,
@@ -306,13 +306,13 @@
     "pos": 6,
     "equipo": "NEW TEAM",
     "pts": 12,
-    "pj": 7,
+    "pj": 8,
     "pg": 4,
     "pe": 0,
-    "pp": 3,
-    "gf": 36,
-    "gc": 24,
-    "dg": 12,
+    "pp": 4,
+    "gf": 41,
+    "gc": 35,
+    "dg": 6,
     "idequipo": "1242228327850"
    },
    {
@@ -821,8 +821,8 @@
     "fecha": "2026-11-28T20:00:00",
     "equipo1": "REAL RIF FC",
     "equipo2": "NEW TEAM",
-    "goles": 0,
-    "golesc": 0,
+    "goles": 11,
+    "golesc": 5,
     "pabellon": "Pabellon Villafontana"
    },
    {
@@ -1798,9 +1798,94 @@
    ]
   },
   {
+   "idequipo": "4300686227850",
+   "equipo": "REAL RIF FC",
+   "pos": 2,
+   "scorers": [
+    {
+     "pos": 1,
+     "nombre": "Mohamed , Lamrini",
+     "goles": 13,
+     "pj": 6
+    },
+    {
+     "pos": 2,
+     "nombre": "Adam, Lamrini",
+     "goles": 12,
+     "pj": 5
+    },
+    {
+     "pos": 3,
+     "nombre": "Alberto Andrei , Nastasescu",
+     "goles": 12,
+     "pj": 6
+    },
+    {
+     "pos": 4,
+     "nombre": "Jose Luis, Fuentes",
+     "goles": 7,
+     "pj": 4
+    },
+    {
+     "pos": 5,
+     "nombre": "David, Martínez",
+     "goles": 5,
+     "pj": 5
+    },
+    {
+     "pos": 6,
+     "nombre": "Daouda, Berete",
+     "goles": 3,
+     "pj": 4
+    },
+    {
+     "pos": 7,
+     "nombre": "Ismael, Ettahri",
+     "goles": 3,
+     "pj": 4
+    },
+    {
+     "pos": 8,
+     "nombre": "Mohamed, Aharram",
+     "goles": 3,
+     "pj": 8
+    },
+    {
+     "pos": 9,
+     "nombre": "Daniel, Aldegunde",
+     "goles": 1,
+     "pj": 5
+    },
+    {
+     "pos": 10,
+     "nombre": "Guillermo, Romero",
+     "goles": 1,
+     "pj": 3
+    },
+    {
+     "pos": 11,
+     "nombre": "Saad, Achkoukar",
+     "goles": 1,
+     "pj": 8
+    },
+    {
+     "pos": 12,
+     "nombre": "Alaa, Marsou",
+     "goles": 0,
+     "pj": 5
+    },
+    {
+     "pos": 13,
+     "nombre": "Samir, El Arroud",
+     "goles": 0,
+     "pj": 4
+    }
+   ]
+  },
+  {
    "idequipo": "3982051927850",
    "equipo": "TELEFUNKEN 2.0",
-   "pos": 2,
+   "pos": 3,
    "scorers": [
     {
      "pos": 1,
@@ -1861,91 +1946,6 @@
      "nombre": "Mohamed Ali, Ali",
      "goles": 0,
      "pj": 8
-    }
-   ]
-  },
-  {
-   "idequipo": "4300686227850",
-   "equipo": "REAL RIF FC",
-   "pos": 3,
-   "scorers": [
-    {
-     "pos": 1,
-     "nombre": "Alberto Andrei , Nastasescu",
-     "goles": 12,
-     "pj": 6
-    },
-    {
-     "pos": 2,
-     "nombre": "Mohamed , Lamrini",
-     "goles": 11,
-     "pj": 5
-    },
-    {
-     "pos": 3,
-     "nombre": "Adam, Lamrini",
-     "goles": 9,
-     "pj": 4
-    },
-    {
-     "pos": 4,
-     "nombre": "Jose Luis, Fuentes",
-     "goles": 5,
-     "pj": 3
-    },
-    {
-     "pos": 5,
-     "nombre": "Daouda, Berete",
-     "goles": 3,
-     "pj": 4
-    },
-    {
-     "pos": 6,
-     "nombre": "David, Martínez",
-     "goles": 3,
-     "pj": 4
-    },
-    {
-     "pos": 7,
-     "nombre": "Ismael, Ettahri",
-     "goles": 2,
-     "pj": 3
-    },
-    {
-     "pos": 8,
-     "nombre": "Mohamed, Aharram",
-     "goles": 2,
-     "pj": 7
-    },
-    {
-     "pos": 9,
-     "nombre": "Daniel, Aldegunde",
-     "goles": 1,
-     "pj": 4
-    },
-    {
-     "pos": 10,
-     "nombre": "Guillermo, Romero",
-     "goles": 1,
-     "pj": 2
-    },
-    {
-     "pos": 11,
-     "nombre": "Saad, Achkoukar",
-     "goles": 1,
-     "pj": 7
-    },
-    {
-     "pos": 12,
-     "nombre": "Alaa, Marsou",
-     "goles": 0,
-     "pj": 5
-    },
-    {
-     "pos": 13,
-     "nombre": "Samir, El Arroud",
-     "goles": 0,
-     "pj": 3
     }
    ]
   },
@@ -2121,8 +2121,8 @@
     {
      "pos": 1,
      "nombre": "Mohamed Reda, El Bassafi",
-     "goles": 11,
-     "pj": 7
+     "goles": 13,
+     "pj": 8
     },
     {
      "pos": 2,
@@ -2132,21 +2132,21 @@
     },
     {
      "pos": 3,
-     "nombre": "Ivan, Guerrero",
-     "goles": 4,
+     "nombre": "Mohamed Said, El Maimouni",
+     "goles": 5,
      "pj": 5
     },
     {
      "pos": 4,
-     "nombre": "Francisco, Cruz",
-     "goles": 3,
-     "pj": 5
+     "nombre": "Ivan, Guerrero",
+     "goles": 4,
+     "pj": 6
     },
     {
      "pos": 5,
-     "nombre": "Mohamed Said, El Maimouni",
+     "nombre": "Francisco, Cruz",
      "goles": 3,
-     "pj": 4
+     "pj": 5
     },
     {
      "pos": 6,
@@ -2168,48 +2168,60 @@
     },
     {
      "pos": 9,
-     "nombre": "Fernando, Alonso",
+     "nombre": "Elian Aldair, Armas",
      "goles": 1,
-     "pj": 7
+     "pj": 4
     },
     {
      "pos": 10,
+     "nombre": "Fernando, Alonso",
+     "goles": 1,
+     "pj": 8
+    },
+    {
+     "pos": 11,
      "nombre": "Mouad, Nouinou",
      "goles": 1,
      "pj": 1
     },
     {
-     "pos": 11,
+     "pos": 12,
      "nombre": "Alhagie Chondeh, Sagnia",
      "goles": 0,
      "pj": 1
     },
     {
-     "pos": 12,
-     "nombre": "Carlos, Rupakoho",
+     "pos": 13,
+     "nombre": "Carlos Andres, Perez",
      "goles": 0,
-     "pj": 7
+     "pj": 1
     },
     {
-     "pos": 13,
+     "pos": 14,
+     "nombre": "Carlos, Rupakoho",
+     "goles": 0,
+     "pj": 8
+    },
+    {
+     "pos": 15,
      "nombre": "Daniel, Lindo",
      "goles": 0,
      "pj": 3
     },
     {
-     "pos": 14,
-     "nombre": "Elian Aldair, Armas",
-     "goles": 0,
-     "pj": 3
-    },
-    {
-     "pos": 15,
+     "pos": 16,
      "nombre": "Jonathan Jose, Miñano",
      "goles": 0,
      "pj": 1
     },
     {
-     "pos": 16,
+     "pos": 17,
+     "nombre": "Rodrigo Alejandro, Suarez",
+     "goles": 0,
+     "pj": 1
+    },
+    {
+     "pos": 18,
      "nombre": "Youssef, El-",
      "goles": 0,
      "pj": 2
