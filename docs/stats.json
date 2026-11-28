@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:31:04+01:00",
+ "updated": "2026-11-28T21:01:18+01:00",
  "next_rival": {
   "name": "EL RIO FC",
   "match_id": "245251",
@@ -835,8 +835,8 @@
     "fecha": "2026-11-28T21:00:00",
     "equipo1": "JORHINTON FC",
     "equipo2": "DESCANSO FC",
-    "goles": null,
-    "golesc": null,
+    "goles": 0,
+    "golesc": 0,
     "pabellon": "Pabellon Pau"
    },
    {
@@ -845,8 +845,8 @@
     "fecha": "2026-11-28T21:00:00",
     "equipo1": "TITOS FC",
     "equipo2": "PALESTINA FC",
-    "goles": null,
-    "golesc": null,
+    "goles": 0,
+    "golesc": 0,
     "pabellon": "Pabellon Villafontana"
    },
    {
