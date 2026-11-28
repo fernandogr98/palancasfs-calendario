@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:16:01+01:00",
+ "updated": "2026-11-28T23:31:04+01:00",
  "next_rival": {
   "name": "DESCANSO FC",
   "match_id": "245257",
@@ -252,6 +252,19 @@
    },
    {
     "pos": 2,
+    "equipo": "TELEFUNKEN 2.0",
+    "pts": 19,
+    "pj": 8,
+    "pg": 6,
+    "pe": 1,
+    "pp": 1,
+    "gf": 33,
+    "gc": 18,
+    "dg": 15,
+    "idequipo": "3982051927850"
+   },
+   {
+    "pos": 3,
     "equipo": "REAL RIF FC",
     "pts": 16,
     "pj": 7,
@@ -264,7 +277,7 @@
     "idequipo": "4300686227850"
    },
    {
-    "pos": 3,
+    "pos": 4,
     "equipo": "TITOS FC",
     "pts": 16,
     "pj": 7,
@@ -275,19 +288,6 @@
     "gc": 25,
     "dg": 18,
     "idequipo": "9322235727850"
-   },
-   {
-    "pos": 4,
-    "equipo": "TELEFUNKEN 2.0",
-    "pts": 16,
-    "pj": 7,
-    "pg": 5,
-    "pe": 1,
-    "pp": 1,
-    "gf": 26,
-    "gc": 17,
-    "dg": 9,
-    "idequipo": "3982051927850"
    },
    {
     "pos": 5,
@@ -319,13 +319,13 @@
     "pos": 7,
     "equipo": "TANGER CF",
     "pts": 11,
-    "pj": 7,
+    "pj": 8,
     "pg": 3,
     "pe": 2,
-    "pp": 2,
-    "gf": 36,
-    "gc": 34,
-    "dg": 2,
+    "pp": 3,
+    "gf": 37,
+    "gc": 41,
+    "dg": -4,
     "idequipo": "5332307327850"
    },
    {
@@ -861,8 +861,8 @@
     "fecha": "2026-11-28T22:00:00",
     "equipo1": "TELEFUNKEN 2.0",
     "equipo2": "TANGER CF",
-    "goles": 0,
-    "golesc": 0,
+    "goles": 7,
+    "golesc": 1,
     "pabellon": "Pabellon Pau"
    },
    {
@@ -1798,9 +1798,76 @@
    ]
   },
   {
+   "idequipo": "3982051927850",
+   "equipo": "TELEFUNKEN 2.0",
+   "pos": 2,
+   "scorers": [
+    {
+     "pos": 1,
+     "nombre": "Usama, Kouraj",
+     "goles": 7,
+     "pj": 7
+    },
+    {
+     "pos": 2,
+     "nombre": "Ahmed, Achkoukar",
+     "goles": 5,
+     "pj": 6
+    },
+    {
+     "pos": 3,
+     "nombre": "Ibrahim, Amanssour",
+     "goles": 5,
+     "pj": 3
+    },
+    {
+     "pos": 4,
+     "nombre": "Mohammed, Amanssour",
+     "goles": 4,
+     "pj": 3
+    },
+    {
+     "pos": 5,
+     "nombre": "Ahmed, El Boujdaini",
+     "goles": 3,
+     "pj": 8
+    },
+    {
+     "pos": 6,
+     "nombre": "Nouaman, El Falaki",
+     "goles": 3,
+     "pj": 6
+    },
+    {
+     "pos": 7,
+     "nombre": "Oussama, Amanssour",
+     "goles": 3,
+     "pj": 7
+    },
+    {
+     "pos": 8,
+     "nombre": "Sergio, Calabia",
+     "goles": 3,
+     "pj": 7
+    },
+    {
+     "pos": 9,
+     "nombre": "Hamza, Khachcha",
+     "goles": 0,
+     "pj": 7
+    },
+    {
+     "pos": 10,
+     "nombre": "Mohamed Ali, Ali",
+     "goles": 0,
+     "pj": 8
+    }
+   ]
+  },
+  {
    "idequipo": "4300686227850",
    "equipo": "REAL RIF FC",
-   "pos": 2,
+   "pos": 3,
    "scorers": [
     {
      "pos": 1,
@@ -1885,7 +1952,7 @@
   {
    "idequipo": "9322235727850",
    "equipo": "TITOS FC",
-   "pos": 3,
+   "pos": 4,
    "scorers": [
     {
      "pos": 1,
@@ -1970,73 +2037,6 @@
      "nombre": "Mario, Muñoz",
      "goles": 0,
      "pj": 1
-    }
-   ]
-  },
-  {
-   "idequipo": "3982051927850",
-   "equipo": "TELEFUNKEN 2.0",
-   "pos": 4,
-   "scorers": [
-    {
-     "pos": 1,
-     "nombre": "Usama, Kouraj",
-     "goles": 7,
-     "pj": 6
-    },
-    {
-     "pos": 2,
-     "nombre": "Ahmed, Achkoukar",
-     "goles": 5,
-     "pj": 6
-    },
-    {
-     "pos": 3,
-     "nombre": "Ibrahim, Amanssour",
-     "goles": 3,
-     "pj": 2
-    },
-    {
-     "pos": 4,
-     "nombre": "Sergio, Calabia",
-     "goles": 3,
-     "pj": 6
-    },
-    {
-     "pos": 5,
-     "nombre": "Ahmed, El Boujdaini",
-     "goles": 2,
-     "pj": 7
-    },
-    {
-     "pos": 6,
-     "nombre": "Mohammed, Amanssour",
-     "goles": 2,
-     "pj": 2
-    },
-    {
-     "pos": 7,
-     "nombre": "Nouaman, El Falaki",
-     "goles": 2,
-     "pj": 5
-    },
-    {
-     "pos": 8,
-     "nombre": "Oussama, Amanssour",
-     "goles": 2,
-     "pj": 6
-    },
-    {
-     "pos": 9,
-     "nombre": "Hamza, Khachcha",
-     "goles": 0,
-     "pj": 7
-    },
-    {
-     "pos": 10,
-     "nombre": "Mohamed Ali, Ali",
-     "goles": 0,
-     "pj": 7
     }
    ]
   },
@@ -2236,20 +2236,20 @@
     {
      "pos": 1,
      "nombre": "Ilias , El Boujdaini",
-     "goles": 15,
-     "pj": 6
+     "goles": 16,
+     "pj": 7
     },
     {
      "pos": 2,
      "nombre": "Rayane , Berdouz",
      "goles": 9,
-     "pj": 7
+     "pj": 8
     },
     {
      "pos": 3,
      "nombre": "Yassir , El Guelbazori",
      "goles": 5,
-     "pj": 7
+     "pj": 8
     },
     {
      "pos": 4,
@@ -2267,19 +2267,19 @@
      "pos": 6,
      "nombre": "Anas, Zaidi",
      "goles": 1,
-     "pj": 1
+     "pj": 2
     },
     {
      "pos": 7,
      "nombre": "Ayman, Achnit",
      "goles": 1,
-     "pj": 5
+     "pj": 6
     },
     {
      "pos": 8,
      "nombre": "Mohamed, Achnit",
      "goles": 1,
-     "pj": 6
+     "pj": 7
     },
     {
      "pos": 9,
@@ -2297,22 +2297,34 @@
      "pos": 11,
      "nombre": "Imran, Maali",
      "goles": 0,
-     "pj": 7
+     "pj": 8
     },
     {
      "pos": 12,
+     "nombre": "Mahdi, Bakkali",
+     "goles": 0,
+     "pj": 1
+    },
+    {
+     "pos": 13,
      "nombre": "Mario , De Cristo",
      "goles": 0,
      "pj": 5
     },
     {
-     "pos": 13,
-     "nombre": "Mohamed, Rabah",
+     "pos": 14,
+     "nombre": "Mohamed , Aoulad Lemkadem",
      "goles": 0,
-     "pj": 6
+     "pj": 1
     },
     {
-     "pos": 14,
+     "pos": 15,
+     "nombre": "Mohamed, Rabah",
+     "goles": 0,
+     "pj": 7
+    },
+    {
+     "pos": 16,
      "nombre": "Omar , Rabah",
      "goles": 0,
      "pj": 4

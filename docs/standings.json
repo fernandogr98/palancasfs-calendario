@@ -14,6 +14,19 @@
  },
  {
   "pos": 2,
+  "equipo": "TELEFUNKEN 2.0",
+  "pts": 19,
+  "pj": 8,
+  "pg": 6,
+  "pe": 1,
+  "pp": 1,
+  "gf": 33,
+  "gc": 18,
+  "dg": 15,
+  "idequipo": "3982051927850"
+ },
+ {
+  "pos": 3,
   "equipo": "REAL RIF FC",
   "pts": 16,
   "pj": 7,
@@ -26,7 +39,7 @@
   "idequipo": "4300686227850"
  },
  {
-  "pos": 3,
+  "pos": 4,
   "equipo": "TITOS FC",
   "pts": 16,
   "pj": 7,
@@ -37,19 +50,6 @@
   "gc": 25,
   "dg": 18,
   "idequipo": "9322235727850"
- },
- {
-  "pos": 4,
-  "equipo": "TELEFUNKEN 2.0",
-  "pts": 16,
-  "pj": 7,
-  "pg": 5,
-  "pe": 1,
-  "pp": 1,
-  "gf": 26,
-  "gc": 17,
-  "dg": 9,
-  "idequipo": "3982051927850"
  },
  {
   "pos": 5,
@@ -81,13 +81,13 @@
   "pos": 7,
   "equipo": "TANGER CF",
   "pts": 11,
-  "pj": 7,
+  "pj": 8,
   "pg": 3,
   "pe": 2,
-  "pp": 2,
-  "gf": 36,
-  "gc": 34,
-  "dg": 2,
+  "pp": 3,
+  "gf": 37,
+  "gc": 41,
+  "dg": -4,
   "idequipo": "5332307327850"
  },
  {
