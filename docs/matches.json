@@ -85,8 +85,8 @@
   "fecha": "2026-12-12T22:00:00",
   "equipo1": "DESCANSO FC",
   "equipo2": "PALANCAS FS",
-  "goles": null,
-  "golesc": null,
+  "goles": 0,
+  "golesc": 0,
   "pabellon": "Pabellon Villafontana"
  },
  {
