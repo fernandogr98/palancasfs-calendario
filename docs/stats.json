@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:01:26+01:00",
+ "updated": "2026-12-12T21:01:25+01:00",
  "next_rival": {
   "name": "DESCANSO FC",
   "match_id": "245257",
@@ -891,8 +891,8 @@
     "fecha": "2026-12-12T21:00:00",
     "equipo1": "TELEFUNKEN 2.0",
     "equipo2": "REAL RIF FC",
-    "goles": null,
-    "golesc": null,
+    "goles": 0,
+    "golesc": 0,
     "pabellon": "Pabellon Villafontana"
    },
    {
