@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:01:23+01:00",
+ "updated": "2026-12-12T22:16:22+01:00",
  "next_rival": {
   "name": "JORHINTON FC",
   "match_id": "245260",
@@ -258,29 +258,29 @@
    },
    {
     "pos": 2,
-    "equipo": "REAL RIF FC",
-    "pts": 19,
-    "pj": 8,
-    "pg": 6,
+    "equipo": "TELEFUNKEN 2.0",
+    "pts": 22,
+    "pj": 9,
+    "pg": 7,
     "pe": 1,
     "pp": 1,
-    "gf": 61,
-    "gc": 27,
-    "dg": 34,
-    "idequipo": "4300686227850"
+    "gf": 36,
+    "gc": 19,
+    "dg": 17,
+    "idequipo": "3982051927850"
    },
    {
     "pos": 3,
-    "equipo": "TELEFUNKEN 2.0",
+    "equipo": "REAL RIF FC",
     "pts": 19,
-    "pj": 8,
+    "pj": 9,
     "pg": 6,
     "pe": 1,
-    "pp": 1,
-    "gf": 33,
-    "gc": 18,
-    "dg": 15,
-    "idequipo": "3982051927850"
+    "pp": 2,
+    "gf": 62,
+    "gc": 30,
+    "dg": 32,
+    "idequipo": "4300686227850"
    },
    {
     "pos": 4,
@@ -897,8 +897,8 @@
     "fecha": "2026-12-12T21:00:00",
     "equipo1": "TELEFUNKEN 2.0",
     "equipo2": "REAL RIF FC",
-    "goles": 0,
-    "golesc": 0,
+    "goles": 3,
+    "golesc": 1,
     "pabellon": "Pabellon Villafontana"
    },
    {
@@ -1804,33 +1804,106 @@
    ]
   },
   {
-   "idequipo": "4300686227850",
-   "equipo": "REAL RIF FC",
+   "idequipo": "3982051927850",
+   "equipo": "TELEFUNKEN 2.0",
    "pos": 2,
    "scorers": [
     {
      "pos": 1,
+     "nombre": "Ibrahim, Amanssour",
+     "goles": 7,
+     "pj": 4
+    },
+    {
+     "pos": 2,
+     "nombre": "Usama, Kouraj",
+     "goles": 7,
+     "pj": 8
+    },
+    {
+     "pos": 3,
+     "nombre": "Ahmed, Achkoukar",
+     "goles": 5,
+     "pj": 7
+    },
+    {
+     "pos": 4,
+     "nombre": "Mohammed, Amanssour",
+     "goles": 4,
+     "pj": 3
+    },
+    {
+     "pos": 5,
+     "nombre": "Nouaman, El Falaki",
+     "goles": 4,
+     "pj": 7
+    },
+    {
+     "pos": 6,
+     "nombre": "Ahmed, El Boujdaini",
+     "goles": 3,
+     "pj": 8
+    },
+    {
+     "pos": 7,
+     "nombre": "Oussama, Amanssour",
+     "goles": 3,
+     "pj": 8
+    },
+    {
+     "pos": 8,
+     "nombre": "Sergio, Calabia",
+     "goles": 3,
+     "pj": 8
+    },
+    {
+     "pos": 9,
+     "nombre": "Hamza, Khachcha",
+     "goles": 0,
+     "pj": 8
+    },
+    {
+     "pos": 10,
+     "nombre": "Mohamed Ali, Ali",
+     "goles": 0,
+     "pj": 9
+    },
+    {
+     "pos": 11,
+     "nombre": "Mohamed, Achkoukar",
+     "goles": 0,
+     "pj": 1
+    }
+   ]
+  },
+  {
+   "idequipo": "4300686227850",
+   "equipo": "REAL RIF FC",
+   "pos": 3,
+   "scorers": [
+    {
+     "pos": 1,
      "nombre": "Mohamed , Lamrini",
-     "goles": 13,
-     "pj": 6
+     "goles": 14,
+     "pj": 7
     },
     {
      "pos": 2,
      "nombre": "Adam, Lamrini",
      "goles": 12,
-     "pj": 5
+     "pj": 6
     },
     {
      "pos": 3,
      "nombre": "Alberto Andrei , Nastasescu",
      "goles": 12,
-     "pj": 6
+     "pj": 7
     },
     {
      "pos": 4,
      "nombre": "Jose Luis, Fuentes",
      "goles": 7,
-     "pj": 4
+     "pj": 5
     },
     {
      "pos": 5,
@@ -1842,37 +1915,37 @@
      "pos": 6,
      "nombre": "Daouda, Berete",
      "goles": 3,
-     "pj": 4
+     "pj": 5
     },
     {
      "pos": 7,
      "nombre": "Ismael, Ettahri",
      "goles": 3,
-     "pj": 4
+     "pj": 5
     },
     {
      "pos": 8,
      "nombre": "Mohamed, Aharram",
      "goles": 3,
-     "pj": 8
+     "pj": 9
     },
     {
      "pos": 9,
      "nombre": "Daniel, Aldegunde",
      "goles": 1,
-     "pj": 5
+     "pj": 6
     },
     {
      "pos": 10,
      "nombre": "Guillermo, Romero",
      "goles": 1,
-     "pj": 3
+     "pj": 4
     },
     {
      "pos": 11,
      "nombre": "Saad, Achkoukar",
      "goles": 1,
-     "pj": 8
+     "pj": 9
     },
     {
      "pos": 12,
@@ -1884,74 +1957,7 @@
      "pos": 13,
      "nombre": "Samir, El Arroud",
      "goles": 0,
-     "pj": 4
-    }
-   ]
-  },
-  {
-   "idequipo": "3982051927850",
-   "equipo": "TELEFUNKEN 2.0",
-   "pos": 3,
-   "scorers": [
-    {
-     "pos": 1,
-     "nombre": "Usama, Kouraj",
-     "goles": 7,
-     "pj": 7
-    },
-    {
-     "pos": 2,
-     "nombre": "Ahmed, Achkoukar",
-     "goles": 5,
-     "pj": 6
-    },
-    {
-     "pos": 3,
-     "nombre": "Ibrahim, Amanssour",
-     "goles": 5,
-     "pj": 3
-    },
-    {
-     "pos": 4,
-     "nombre": "Mohammed, Amanssour",
-     "goles": 4,
-     "pj": 3
-    },
-    {
-     "pos": 5,
-     "nombre": "Ahmed, El Boujdaini",
-     "goles": 3,
-     "pj": 8
-    },
-    {
-     "pos": 6,
-     "nombre": "Nouaman, El Falaki",
-     "goles": 3,
-     "pj": 6
-    },
-    {
-     "pos": 7,
-     "nombre": "Oussama, Amanssour",
-     "goles": 3,
-     "pj": 7
-    },
-    {
-     "pos": 8,
-     "nombre": "Sergio, Calabia",
-     "goles": 3,
-     "pj": 7
-    },
-    {
-     "pos": 9,
-     "nombre": "Hamza, Khachcha",
-     "goles": 0,
-     "pj": 7
-    },
-    {
-     "pos": 10,
-     "nombre": "Mohamed Ali, Ali",
-     "goles": 0,
-     "pj": 8
+     "pj": 5
     }
    ]
   },
