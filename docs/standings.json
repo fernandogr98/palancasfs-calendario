@@ -53,6 +53,19 @@
  },
  {
   "pos": 5,
+  "equipo": "EL RIO FC",
+  "pts": 15,
+  "pj": 9,
+  "pg": 5,
+  "pe": 0,
+  "pp": 4,
+  "gf": 46,
+  "gc": 38,
+  "dg": 8,
+  "idequipo": "1108464127850"
+ },
+ {
+  "pos": 6,
   "equipo": "PALESTINA FC",
   "pts": 12,
   "pj": 8,
@@ -65,7 +78,7 @@
   "idequipo": "8204394527850"
  },
  {
-  "pos": 6,
+  "pos": 7,
   "equipo": "NEW TEAM",
   "pts": 12,
   "pj": 8,
@@ -76,19 +89,6 @@
   "gc": 35,
   "dg": 6,
   "idequipo": "1242228327850"
- },
- {
-  "pos": 7,
-  "equipo": "EL RIO FC",
-  "pts": 12,
-  "pj": 8,
-  "pg": 4,
-  "pe": 0,
-  "pp": 4,
-  "gf": 37,
-  "gc": 33,
-  "dg": 4,
-  "idequipo": "1108464127850"
  },
  {
   "pos": 8,
@@ -146,13 +146,13 @@
   "pos": 12,
   "equipo": "LUGAREÑOS FC",
   "pts": 0,
-  "pj": 8,
+  "pj": 9,
   "pg": 0,
   "pe": 0,
-  "pp": 8,
-  "gf": 12,
-  "gc": 57,
-  "dg": -45,
+  "pp": 9,
+  "gf": 17,
+  "gc": 66,
+  "dg": -49,
   "idequipo": "2792034727850"
  }
 ]

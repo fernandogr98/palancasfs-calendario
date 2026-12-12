@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:01:25+01:00",
+ "updated": "2026-12-12T21:16:22+01:00",
  "next_rival": {
   "name": "DESCANSO FC",
   "match_id": "245257",
@@ -291,6 +291,19 @@
    },
    {
     "pos": 5,
+    "equipo": "EL RIO FC",
+    "pts": 15,
+    "pj": 9,
+    "pg": 5,
+    "pe": 0,
+    "pp": 4,
+    "gf": 46,
+    "gc": 38,
+    "dg": 8,
+    "idequipo": "1108464127850"
+   },
+   {
+    "pos": 6,
     "equipo": "PALESTINA FC",
     "pts": 12,
     "pj": 8,
@@ -303,7 +316,7 @@
     "idequipo": "8204394527850"
    },
    {
-    "pos": 6,
+    "pos": 7,
     "equipo": "NEW TEAM",
     "pts": 12,
     "pj": 8,
@@ -314,19 +327,6 @@
     "gc": 35,
     "dg": 6,
     "idequipo": "1242228327850"
-   },
-   {
-    "pos": 7,
-    "equipo": "EL RIO FC",
-    "pts": 12,
-    "pj": 8,
-    "pg": 4,
-    "pe": 0,
-    "pp": 4,
-    "gf": 37,
-    "gc": 33,
-    "dg": 4,
-    "idequipo": "1108464127850"
    },
    {
     "pos": 8,
@@ -384,13 +384,13 @@
     "pos": 12,
     "equipo": "LUGAREÑOS FC",
     "pts": 0,
-    "pj": 8,
+    "pj": 9,
     "pg": 0,
     "pe": 0,
-    "pp": 8,
-    "gf": 12,
-    "gc": 57,
-    "dg": -45,
+    "pp": 9,
+    "gf": 17,
+    "gc": 66,
+    "dg": -49,
     "idequipo": "2792034727850"
    }
   ],
@@ -881,8 +881,8 @@
     "fecha": "2026-12-12T20:00:00",
     "equipo1": "EL RIO FC",
     "equipo2": "LUGAREÑOS FC",
-    "goles": 0,
-    "golesc": 0,
+    "goles": 9,
+    "golesc": 5,
     "pabellon": "Pabellon Villafontana"
    },
    {
@@ -2041,9 +2041,94 @@
    ]
   },
   {
+   "idequipo": "1108464127850",
+   "equipo": "EL RIO FC",
+   "pos": 5,
+   "scorers": [
+    {
+     "pos": 1,
+     "nombre": "Rayan , El Ayachi",
+     "goles": 9,
+     "pj": 8
+    },
+    {
+     "pos": 2,
+     "nombre": "Harry, Aham",
+     "goles": 8,
+     "pj": 6
+    },
+    {
+     "pos": 3,
+     "nombre": "Elias, El Baji",
+     "goles": 5,
+     "pj": 8
+    },
+    {
+     "pos": 4,
+     "nombre": "Manuel Antonio, Kostiche",
+     "goles": 5,
+     "pj": 6
+    },
+    {
+     "pos": 5,
+     "nombre": "Youssef , Melhay",
+     "goles": 5,
+     "pj": 9
+    },
+    {
+     "pos": 6,
+     "nombre": "Ayman , Belhaja",
+     "goles": 3,
+     "pj": 7
+    },
+    {
+     "pos": 7,
+     "nombre": "Ilyasse, Zemraki",
+     "goles": 3,
+     "pj": 6
+    },
+    {
+     "pos": 8,
+     "nombre": "Yassin , Benali",
+     "goles": 3,
+     "pj": 5
+    },
+    {
+     "pos": 9,
+     "nombre": "Joel, Sidibe N",
+     "goles": 2,
+     "pj": 3
+    },
+    {
+     "pos": 10,
+     "nombre": "Salaheddin , Achaib",
+     "goles": 2,
+     "pj": 7
+    },
+    {
+     "pos": 11,
+     "nombre": "Yassin, El Ayadi",
+     "goles": 1,
+     "pj": 4
+    },
+    {
+     "pos": 12,
+     "nombre": "Anas, El B",
+     "goles": 0,
+     "pj": 7
+    },
+    {
+     "pos": 13,
+     "nombre": "Bilal, Lambarki",
+     "goles": 0,
+     "pj": 2
+    }
+   ]
+  },
+  {
    "idequipo": "8204394527850",
    "equipo": "PALESTINA FC",
-   "pos": 5,
+   "pos": 6,
    "scorers": [
     {
      "pos": 1,
@@ -2116,7 +2201,7 @@
   {
    "idequipo": "1242228327850",
    "equipo": "NEW TEAM",
-   "pos": 6,
+   "pos": 7,
    "scorers": [
     {
      "pos": 1,
@@ -2225,91 +2310,6 @@
      "nombre": "Youssef, El-",
      "goles": 0,
      "pj": 2
-    }
-   ]
-  },
-  {
-   "idequipo": "1108464127850",
-   "equipo": "EL RIO FC",
-   "pos": 7,
-   "scorers": [
-    {
-     "pos": 1,
-     "nombre": "Rayan , El Ayachi",
-     "goles": 9,
-     "pj": 8
-    },
-    {
-     "pos": 2,
-     "nombre": "Harry, Aham",
-     "goles": 8,
-     "pj": 6
-    },
-    {
-     "pos": 3,
-     "nombre": "Manuel Antonio, Kostiche",
-     "goles": 5,
-     "pj": 6
-    },
-    {
-     "pos": 4,
-     "nombre": "Youssef , Melhay",
-     "goles": 4,
-     "pj": 8
-    },
-    {
-     "pos": 5,
-     "nombre": "Ayman , Belhaja",
-     "goles": 3,
-     "pj": 7
-    },
-    {
-     "pos": 6,
-     "nombre": "Yassin , Benali",
-     "goles": 3,
-     "pj": 5
-    },
-    {
-     "pos": 7,
-     "nombre": "Joel, Sidibe N",
-     "goles": 2,
-     "pj": 3
-    },
-    {
-     "pos": 8,
-     "nombre": "Elias, El Baji",
-     "goles": 1,
-     "pj": 7
-    },
-    {
-     "pos": 9,
-     "nombre": "Ilyasse, Zemraki",
-     "goles": 1,
-     "pj": 5
-    },
-    {
-     "pos": 10,
-     "nombre": "Yassin, El Ayadi",
-     "goles": 1,
-     "pj": 3
-    },
-    {
-     "pos": 11,
-     "nombre": "Anas, El B",
-     "goles": 0,
-     "pj": 6
-    },
-    {
-     "pos": 12,
-     "nombre": "Bilal, Lambarki",
-     "goles": 0,
-     "pj": 2
-    },
-    {
-     "pos": 13,
-     "nombre": "Salaheddin , Achaib",
-     "goles": 0,
-     "pj": 6
     }
    ]
   },
@@ -2720,75 +2720,81 @@
    "scorers": [
     {
      "pos": 1,
-     "nombre": "Hugo, Paradela",
-     "goles": 5,
+     "nombre": "Christian, Gómez",
+     "goles": 6,
      "pj": 8
     },
     {
      "pos": 2,
-     "nombre": "Christian, Gómez",
-     "goles": 4,
-     "pj": 7
+     "nombre": "Hugo, Paradela",
+     "goles": 5,
+     "pj": 9
     },
     {
      "pos": 3,
+     "nombre": "Izan, Berrocal",
+     "goles": 3,
+     "pj": 8
+    },
+    {
+     "pos": 4,
+     "nombre": "Jose Luis, Lopez",
+     "goles": 2,
+     "pj": 5
+    },
+    {
+     "pos": 5,
      "nombre": "Diego, Castañera",
      "goles": 1,
      "pj": 6
     },
     {
-     "pos": 4,
-     "nombre": "Izan, Berrocal",
-     "goles": 1,
-     "pj": 7
-    },
-    {
-     "pos": 5,
-     "nombre": "Jose Luis, Lopez",
-     "goles": 1,
-     "pj": 4
-    },
-    {
      "pos": 6,
+     "nombre": "Aarón, Moral",
+     "goles": 0,
+     "pj": 1
+    },
+    {
+     "pos": 7,
      "nombre": "Alberto, De La Vega",
      "goles": 0,
      "pj": 4
     },
     {
-     "pos": 7,
-     "nombre": "Alejandro, Velarde",
-     "goles": 0,
-     "pj": 4
-    },
-    {
      "pos": 8,
-     "nombre": "David, Muñoz",
+     "nombre": "Alejandro, Velarde",
      "goles": 0,
      "pj": 5
     },
     {
      "pos": 9,
+     "nombre": "David, Muñoz",
+     "goles": 0,
+     "pj": 6
+    },
+    {
+     "pos": 10,
      "nombre": "Francisco , Castañera",
      "goles": 0,
      "pj": 5
     },
     {
-     "pos": 10,
+     "pos": 11,
      "nombre": "Ismael, Nieto",
      "goles": 0,
-     "pj": 6
-    },
-    {
-     "pos": 11,
-     "nombre": "Marcos , Arteaga",
-     "goles": 0,
-     "pj": 8
+     "pj": 7
     },
     {
      "pos": 12,
+     "nombre": "Marcos , Arteaga",
+     "goles": 0,
+     "pj": 9
+    },
+    {
+     "pos": 13,
      "nombre": "Rubén, Gómez",
      "goles": 0,
-     "pj": 8
+     "pj": 9
     }
    ]
   }
