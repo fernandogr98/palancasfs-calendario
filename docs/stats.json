@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:16:22+01:00",
+ "updated": "2026-12-12T23:16:22+01:00",
  "next_rival": {
   "name": "JORHINTON FC",
   "match_id": "245260",
@@ -169,27 +169,27 @@
  "players": [
   {
    "pos": 1,
-   "nombre": "Miguel, García",
-   "goles": 10,
-   "pj": 8
-  },
-  {
-   "pos": 2,
-   "nombre": "Víctor Hugo , Karaskiewicz",
-   "goles": 10,
+   "nombre": "Rafael, Manzano",
+   "goles": 15,
    "pj": 7
   },
   {
+   "pos": 2,
+   "nombre": "Miguel, García",
+   "goles": 12,
+   "pj": 9
+  },
+  {
    "pos": 3,
-   "nombre": "Rafael, Manzano",
-   "goles": 9,
-   "pj": 6
+   "nombre": "Víctor Hugo , Karaskiewicz",
+   "goles": 11,
+   "pj": 8
   },
   {
    "pos": 4,
    "nombre": "Daniel, Bajo",
    "goles": 8,
-   "pj": 7
+   "pj": 8
   },
   {
    "pos": 5,
@@ -201,7 +201,7 @@
    "pos": 6,
    "nombre": "Roberto, Rivas",
    "goles": 5,
-   "pj": 5
+   "pj": 6
   },
   {
    "pos": 7,
@@ -225,7 +225,7 @@
    "pos": 10,
    "nombre": "Víctor , Alcaraz",
    "goles": 1,
-   "pj": 8
+   "pj": 9
   },
   {
    "pos": 11,
@@ -246,14 +246,14 @@
    {
     "pos": 1,
     "equipo": "PALANCAS FS",
-    "pts": 22,
-    "pj": 8,
-    "pg": 7,
+    "pts": 25,
+    "pj": 9,
+    "pg": 8,
     "pe": 1,
     "pp": 0,
-    "gf": 56,
-    "gc": 17,
-    "dg": 39,
+    "gf": 65,
+    "gc": 21,
+    "dg": 44,
     "idequipo": "1865573327850"
    },
    {
@@ -351,13 +351,13 @@
     "pos": 9,
     "equipo": "DESCANSO FC",
     "pts": 7,
-    "pj": 8,
+    "pj": 9,
     "pg": 2,
     "pe": 1,
-    "pp": 5,
-    "gf": 30,
-    "gc": 39,
-    "dg": -9,
+    "pp": 6,
+    "gf": 34,
+    "gc": 48,
+    "dg": -14,
     "idequipo": "2714575227850"
    },
    {
@@ -907,8 +907,8 @@
     "fecha": "2026-12-12T22:00:00",
     "equipo1": "DESCANSO FC",
     "equipo2": "PALANCAS FS",
-    "goles": 0,
-    "golesc": 0,
+    "goles": 4,
+    "golesc": 9,
     "pabellon": "Pabellon Villafontana"
    },
    {
@@ -1731,27 +1731,27 @@
    "scorers": [
     {
      "pos": 1,
-     "nombre": "Miguel, García",
-     "goles": 10,
-     "pj": 8
-    },
-    {
-     "pos": 2,
-     "nombre": "Víctor Hugo , Karaskiewicz",
-     "goles": 10,
+     "nombre": "Rafael, Manzano",
+     "goles": 15,
      "pj": 7
     },
     {
+     "pos": 2,
+     "nombre": "Miguel, García",
+     "goles": 12,
+     "pj": 9
+    },
+    {
      "pos": 3,
-     "nombre": "Rafael, Manzano",
-     "goles": 9,
-     "pj": 6
+     "nombre": "Víctor Hugo , Karaskiewicz",
+     "goles": 11,
+     "pj": 8
     },
     {
      "pos": 4,
      "nombre": "Daniel, Bajo",
      "goles": 8,
-     "pj": 7
+     "pj": 8
     },
     {
      "pos": 5,
@@ -1763,7 +1763,7 @@
      "pos": 6,
      "nombre": "Roberto, Rivas",
      "goles": 5,
-     "pj": 5
+     "pj": 6
     },
     {
      "pos": 7,
@@ -1787,7 +1787,7 @@
      "pos": 10,
      "nombre": "Víctor , Alcaraz",
      "goles": 1,
-     "pj": 8
+     "pj": 9
     },
     {
      "pos": 11,
@@ -2436,26 +2436,26 @@
     {
      "pos": 1,
      "nombre": "Louis Arthur, Osio",
-     "goles": 9,
-     "pj": 4
+     "goles": 11,
+     "pj": 5
     },
     {
      "pos": 2,
      "nombre": "Brad Ryan, Osío",
      "goles": 6,
-     "pj": 6
+     "pj": 7
     },
     {
      "pos": 3,
      "nombre": "Izan, Costilla",
-     "goles": 4,
-     "pj": 7
+     "goles": 6,
+     "pj": 8
     },
     {
      "pos": 4,
      "nombre": "Álvaro , Marcos",
      "goles": 3,
-     "pj": 6
+     "pj": 7
     },
     {
      "pos": 5,
@@ -2467,7 +2467,7 @@
      "pos": 6,
      "nombre": "Rubén , Delgado",
      "goles": 2,
-     "pj": 8
+     "pj": 9
     },
     {
      "pos": 7,
@@ -2479,13 +2479,13 @@
      "pos": 8,
      "nombre": "Alvaro, Lobo",
      "goles": 1,
-     "pj": 6
+     "pj": 7
     },
     {
      "pos": 9,
      "nombre": "Cristian , Gutiérrez",
      "goles": 1,
-     "pj": 5
+     "pj": 6
     },
     {
      "pos": 10,
@@ -2515,7 +2515,7 @@
      "pos": 14,
      "nombre": "Rodrigo, Vargas",
      "goles": 0,
-     "pj": 7
+     "pj": 8
     }
    ]
   },

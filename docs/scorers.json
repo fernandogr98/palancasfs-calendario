@@ -1,27 +1,27 @@
 [
  {
   "pos": 1,
-  "nombre": "Miguel, García",
-  "goles": 10,
-  "pj": 8
- },
- {
-  "pos": 2,
-  "nombre": "Víctor Hugo , Karaskiewicz",
-  "goles": 10,
+  "nombre": "Rafael, Manzano",
+  "goles": 15,
   "pj": 7
  },
  {
+  "pos": 2,
+  "nombre": "Miguel, García",
+  "goles": 12,
+  "pj": 9
+ },
+ {
   "pos": 3,
-  "nombre": "Rafael, Manzano",
-  "goles": 9,
-  "pj": 6
+  "nombre": "Víctor Hugo , Karaskiewicz",
+  "goles": 11,
+  "pj": 8
  },
  {
   "pos": 4,
   "nombre": "Daniel, Bajo",
   "goles": 8,
-  "pj": 7
+  "pj": 8
  },
  {
   "pos": 5,
@@ -33,7 +33,7 @@
   "pos": 6,
   "nombre": "Roberto, Rivas",
   "goles": 5,
-  "pj": 5
+  "pj": 6
  },
  {
   "pos": 7,
@@ -57,7 +57,7 @@
   "pos": 10,
   "nombre": "Víctor , Alcaraz",
   "goles": 1,
-  "pj": 8
+  "pj": 9
  },
  {
   "pos": 11,
