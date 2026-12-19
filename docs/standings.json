@@ -53,6 +53,19 @@
  },
  {
   "pos": 5,
+  "equipo": "PALESTINA FC",
+  "pts": 15,
+  "pj": 9,
+  "pg": 5,
+  "pe": 0,
+  "pp": 4,
+  "gf": 59,
+  "gc": 40,
+  "dg": 19,
+  "idequipo": "8204394527850"
+ },
+ {
+  "pos": 6,
   "equipo": "EL RIO FC",
   "pts": 15,
   "pj": 9,
@@ -63,19 +76,6 @@
   "gc": 38,
   "dg": 8,
   "idequipo": "1108464127850"
- },
- {
-  "pos": 6,
-  "equipo": "PALESTINA FC",
-  "pts": 12,
-  "pj": 8,
-  "pg": 4,
-  "pe": 0,
-  "pp": 4,
-  "gf": 52,
-  "gc": 39,
-  "dg": 13,
-  "idequipo": "8204394527850"
  },
  {
   "pos": 7,
@@ -133,13 +133,13 @@
   "pos": 11,
   "equipo": "LOS RETIRADOS F.S",
   "pts": 4,
-  "pj": 8,
+  "pj": 9,
   "pg": 1,
   "pe": 1,
-  "pp": 6,
-  "gf": 15,
-  "gc": 67,
-  "dg": -52,
+  "pp": 7,
+  "gf": 16,
+  "gc": 74,
+  "dg": -58,
   "idequipo": "3413308527850"
  },
  {

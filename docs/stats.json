@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:51:07+01:00",
+ "updated": "2026-12-19T23:01:14+01:00",
  "next_rival": {
   "name": "JORHINTON FC",
   "match_id": "245260",
@@ -297,6 +297,19 @@
    },
    {
     "pos": 5,
+    "equipo": "PALESTINA FC",
+    "pts": 15,
+    "pj": 9,
+    "pg": 5,
+    "pe": 0,
+    "pp": 4,
+    "gf": 59,
+    "gc": 40,
+    "dg": 19,
+    "idequipo": "8204394527850"
+   },
+   {
+    "pos": 6,
     "equipo": "EL RIO FC",
     "pts": 15,
     "pj": 9,
@@ -307,19 +320,6 @@
     "gc": 38,
     "dg": 8,
     "idequipo": "1108464127850"
-   },
-   {
-    "pos": 6,
-    "equipo": "PALESTINA FC",
-    "pts": 12,
-    "pj": 8,
-    "pg": 4,
-    "pe": 0,
-    "pp": 4,
-    "gf": 52,
-    "gc": 39,
-    "dg": 13,
-    "idequipo": "8204394527850"
    },
    {
     "pos": 7,
@@ -377,13 +377,13 @@
     "pos": 11,
     "equipo": "LOS RETIRADOS F.S",
     "pts": 4,
-    "pj": 8,
+    "pj": 9,
     "pg": 1,
     "pe": 1,
-    "pp": 6,
-    "gf": 15,
-    "gc": 67,
-    "dg": -52,
+    "pp": 7,
+    "gf": 16,
+    "gc": 74,
+    "dg": -58,
     "idequipo": "3413308527850"
    },
    {
@@ -937,8 +937,8 @@
     "fecha": "2026-12-19T22:00:00",
     "equipo1": "PALESTINA FC",
     "equipo2": "LOS RETIRADOS F.S",
-    "goles": 0,
-    "golesc": 0,
+    "goles": 7,
+    "golesc": 1,
     "pabellon": "Pabellon Pau"
    },
    {
@@ -2053,9 +2053,82 @@
    ]
   },
   {
+   "idequipo": "8204394527850",
+   "equipo": "PALESTINA FC",
+   "pos": 5,
+   "scorers": [
+    {
+     "pos": 1,
+     "nombre": "Ziyad, Ahaytour",
+     "goles": 13,
+     "pj": 9
+    },
+    {
+     "pos": 2,
+     "nombre": "David Alejandro, Oyola",
+     "goles": 11,
+     "pj": 9
+    },
+    {
+     "pos": 3,
+     "nombre": "Mostafa, Assidah",
+     "goles": 9,
+     "pj": 7
+    },
+    {
+     "pos": 4,
+     "nombre": "Amin, Berdouz",
+     "goles": 7,
+     "pj": 8
+    },
+    {
+     "pos": 5,
+     "nombre": "Ayoub, Assidah",
+     "goles": 5,
+     "pj": 8
+    },
+    {
+     "pos": 6,
+     "nombre": "Hamza, El Ouriagli",
+     "goles": 5,
+     "pj": 8
+    },
+    {
+     "pos": 7,
+     "nombre": "Hasan, El Outmani",
+     "goles": 5,
+     "pj": 5
+    },
+    {
+     "pos": 8,
+     "nombre": "Nizar , Lemaizi",
+     "goles": 2,
+     "pj": 5
+    },
+    {
+     "pos": 9,
+     "nombre": "Oualid, Grine",
+     "goles": 2,
+     "pj": 7
+    },
+    {
+     "pos": 10,
+     "nombre": "Kamal, Bouryal",
+     "goles": 0,
+     "pj": 9
+    },
+    {
+     "pos": 11,
+     "nombre": "Oussama, El Boukkadidi",
+     "goles": 0,
+     "pj": 2
+    }
+   ]
+  },
+  {
    "idequipo": "1108464127850",
    "equipo": "EL RIO FC",
-   "pos": 5,
+   "pos": 6,
    "scorers": [
     {
      "pos": 1,
@@ -2132,79 +2205,6 @@
     {
      "pos": 13,
      "nombre": "Bilal, Lambarki",
-     "goles": 0,
-     "pj": 2
-    }
-   ]
-  },
-  {
-   "idequipo": "8204394527850",
-   "equipo": "PALESTINA FC",
-   "pos": 6,
-   "scorers": [
-    {
-     "pos": 1,
-     "nombre": "Ziyad, Ahaytour",
-     "goles": 11,
-     "pj": 8
-    },
-    {
-     "pos": 2,
-     "nombre": "David Alejandro, Oyola",
-     "goles": 10,
-     "pj": 8
-    },
-    {
-     "pos": 3,
-     "nombre": "Mostafa, Assidah",
-     "goles": 9,
-     "pj": 6
-    },
-    {
-     "pos": 4,
-     "nombre": "Amin, Berdouz",
-     "goles": 6,
-     "pj": 7
-    },
-    {
-     "pos": 5,
-     "nombre": "Hamza, El Ouriagli",
-     "goles": 5,
-     "pj": 7
-    },
-    {
-     "pos": 6,
-     "nombre": "Hasan, El Outmani",
-     "goles": 5,
-     "pj": 5
-    },
-    {
-     "pos": 7,
-     "nombre": "Ayoub, Assidah",
-     "goles": 4,
-     "pj": 7
-    },
-    {
-     "pos": 8,
-     "nombre": "Nizar , Lemaizi",
-     "goles": 1,
-     "pj": 4
-    },
-    {
-     "pos": 9,
-     "nombre": "Oualid, Grine",
-     "goles": 1,
-     "pj": 6
-    },
-    {
-     "pos": 10,
-     "nombre": "Kamal, Bouryal",
-     "goles": 0,
-     "pj": 8
-    },
-    {
-     "pos": 11,
-     "nombre": "Oussama, El Boukkadidi",
      "goles": 0,
      "pj": 2
     }
@@ -2630,14 +2630,14 @@
     {
      "pos": 2,
      "nombre": "David, Candelas",
-     "goles": 2,
-     "pj": 8
+     "goles": 3,
+     "pj": 9
     },
     {
      "pos": 3,
      "nombre": "Jonathan, Lázaro",
      "goles": 2,
-     "pj": 3
+     "pj": 4
     },
     {
      "pos": 4,
@@ -2649,19 +2649,19 @@
      "pos": 5,
      "nombre": "Carlos, Muñoz",
      "goles": 1,
-     "pj": 4
+     "pj": 5
     },
     {
      "pos": 6,
      "nombre": "Ivan, Agudo",
      "goles": 1,
-     "pj": 6
+     "pj": 7
     },
     {
      "pos": 7,
      "nombre": "Juan Pedro, Durán",
      "goles": 1,
-     "pj": 6
+     "pj": 7
     },
     {
      "pos": 8,
@@ -2679,46 +2679,52 @@
      "pos": 10,
      "nombre": "Ángel, García",
      "goles": 1,
-     "pj": 4
+     "pj": 5
     },
     {
      "pos": 11,
      "nombre": "Daniel, Román",
      "goles": 0,
-     "pj": 8
+     "pj": 9
     },
     {
      "pos": 12,
      "nombre": "Diego, Múñoz-torrero",
      "goles": 0,
-     "pj": 7
+     "pj": 8
     },
     {
      "pos": 13,
-     "nombre": "Iván, Del Amo",
+     "nombre": "Francisco, Gutierrez",
      "goles": 0,
-     "pj": 6
+     "pj": 1
     },
     {
      "pos": 14,
-     "nombre": "Jose Luis, Sánchez",
+     "nombre": "Iván, Del Amo",
      "goles": 0,
      "pj": 7
     },
     {
      "pos": 15,
-     "nombre": "Miguel, Navarro",
+     "nombre": "Jose Luis, Sánchez",
      "goles": 0,
-     "pj": 1
+     "pj": 8
     },
     {
      "pos": 16,
+     "nombre": "Miguel, Navarro",
+     "goles": 0,
+     "pj": 2
+    },
+    {
+     "pos": 17,
      "nombre": "Pedro, Santiago",
      "goles": 0,
      "pj": 4
     },
     {
-     "pos": 17,
+     "pos": 18,
      "nombre": "Víctor, Díaz",
      "goles": 0,
      "pj": 3
