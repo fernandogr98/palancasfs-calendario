@@ -227,7 +227,8 @@ def _has_score(m: dict) -> bool:
     if not start or start > datetime.now():
         return False
     g, gc = m.get("goles"), m.get("golesc")
-    return str(g) not in ("", "-", "None") and str(gc) not in ("", "-", "None")
+    # 'Inc' (incidencias), 'aplazado', 'suspendido', etc. = aún sin marcador numérico.
+    return str(g).strip().isdigit() and str(gc).strip().isdigit()
 
 
 def _result_for(team: str, m: dict) -> str | None:
