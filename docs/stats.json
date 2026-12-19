@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:46:19+01:00",
+ "updated": "2026-12-19T22:51:07+01:00",
  "next_rival": {
   "name": "JORHINTON FC",
   "match_id": "245260",
@@ -10,100 +10,100 @@
   "jornada": "10",
   "rival_id": "5723989227850",
   "standing": {
-   "pos": 10,
-   "pts": 6,
-   "pj": 8,
-   "pg": 2,
+   "pos": 9,
+   "pts": 9,
+   "pj": 9,
+   "pg": 3,
    "pe": 0,
    "pp": 6,
-   "gf": 31,
-   "gc": 44,
-   "dg": -13
+   "gf": 39,
+   "gc": 50,
+   "dg": -11
   },
   "top_scorers": [
    {
     "pos": 1,
-    "nombre": "Siro, Ibargoyen",
-    "goles": 5,
-    "pj": 5
+    "nombre": "Borja, Andres",
+    "goles": 7,
+    "pj": 4
    },
    {
     "pos": 2,
-    "nombre": "Borja, Andres",
-    "goles": 4,
-    "pj": 3
+    "nombre": "Eduardo, Rey",
+    "goles": 5,
+    "pj": 8
    },
    {
     "pos": 3,
-    "nombre": "Eduardo, Rey",
-    "goles": 4,
-    "pj": 7
+    "nombre": "Miguel, Muñoz",
+    "goles": 5,
+    "pj": 8
    },
    {
     "pos": 4,
-    "nombre": "Miguel, Muñoz",
-    "goles": 4,
-    "pj": 7
+    "nombre": "Siro, Ibargoyen",
+    "goles": 5,
+    "pj": 6
    },
    {
     "pos": 5,
     "nombre": "Alfredo, Salinas",
     "goles": 3,
-    "pj": 8
+    "pj": 9
    },
    {
     "pos": 6,
+    "nombre": "Hector, Tierraseca",
+    "goles": 3,
+    "pj": 8
+   },
+   {
+    "pos": 7,
     "nombre": "Ivan, Sanchez",
     "goles": 3,
     "pj": 4
    },
    {
-    "pos": 7,
+    "pos": 8,
+    "nombre": "Tijani, Santillana",
+    "goles": 3,
+    "pj": 9
+   },
+   {
+    "pos": 9,
     "nombre": "David, Rodriguez",
     "goles": 2,
     "pj": 2
    },
    {
-    "pos": 8,
+    "pos": 10,
     "nombre": "Francisco Javier, Velazquez",
     "goles": 2,
-    "pj": 7
-   },
-   {
-    "pos": 9,
-    "nombre": "Hector, Tierraseca",
-    "goles": 2,
-    "pj": 7
-   },
-   {
-    "pos": 10,
-    "nombre": "Carlos, Perez",
-    "goles": 1,
     "pj": 8
    },
    {
     "pos": 11,
-    "nombre": "Tijani, Santillana",
+    "nombre": "Carlos, Perez",
     "goles": 1,
-    "pj": 8
+    "pj": 9
    },
    {
     "pos": 12,
     "nombre": "Daniel, Esteban",
     "goles": 0,
-    "pj": 3
+    "pj": 4
    },
    {
     "pos": 13,
     "nombre": "David, Villarreal",
     "goles": 0,
-    "pj": 2
+    "pj": 3
    },
    {
     "pos": 14,
     "nombre": "Marcos, Alvarez",
     "goles": 0,
-    "pj": 7
+    "pj": 8
    },
    {
     "pos": 15,
@@ -118,8 +118,8 @@
     "home": "TANGER CF",
     "away": "JORHINTON FC",
     "score": [
-     4,
-     7
+     6,
+     8
     ],
     "result": "V"
    },
@@ -338,17 +338,30 @@
     "pos": 8,
     "equipo": "TANGER CF",
     "pts": 11,
-    "pj": 8,
+    "pj": 9,
     "pg": 3,
     "pe": 2,
-    "pp": 3,
-    "gf": 37,
-    "gc": 41,
-    "dg": -4,
+    "pp": 4,
+    "gf": 43,
+    "gc": 49,
+    "dg": -6,
     "idequipo": "5332307327850"
    },
    {
     "pos": 9,
+    "equipo": "JORHINTON FC",
+    "pts": 9,
+    "pj": 9,
+    "pg": 3,
+    "pe": 0,
+    "pp": 6,
+    "gf": 39,
+    "gc": 50,
+    "dg": -11,
+    "idequipo": "5723989227850"
+   },
+   {
+    "pos": 10,
     "equipo": "DESCANSO FC",
     "pts": 7,
     "pj": 9,
@@ -359,19 +372,6 @@
     "gc": 48,
     "dg": -14,
     "idequipo": "2714575227850"
-   },
-   {
-    "pos": 10,
-    "equipo": "JORHINTON FC",
-    "pts": 6,
-    "pj": 8,
-    "pg": 2,
-    "pe": 0,
-    "pp": 6,
-    "gf": 31,
-    "gc": 44,
-    "dg": -13,
-    "idequipo": "5723989227850"
    },
    {
     "pos": 11,
@@ -917,8 +917,8 @@
     "fecha": "2026-12-19T20:00:00",
     "equipo1": "TANGER CF",
     "equipo2": "JORHINTON FC",
-    "goles": 4,
-    "golesc": 7,
+    "goles": 6,
+    "golesc": 8,
     "pabellon": "Pabellon Pau"
    },
    {
@@ -937,8 +937,8 @@
     "fecha": "2026-12-19T22:00:00",
     "equipo1": "PALESTINA FC",
     "equipo2": "LOS RETIRADOS F.S",
-    "goles": null,
-    "golesc": null,
+    "goles": 0,
+    "golesc": 0,
     "pabellon": "Pabellon Pau"
    },
    {
@@ -2340,85 +2340,85 @@
      "pos": 2,
      "nombre": "Rayane , Berdouz",
      "goles": 9,
-     "pj": 8
+     "pj": 9
     },
     {
      "pos": 3,
      "nombre": "Yassir , El Guelbazori",
      "goles": 5,
-     "pj": 8
+     "pj": 9
     },
     {
      "pos": 4,
+     "nombre": "Anas, Zaidi",
+     "goles": 4,
+     "pj": 3
+    },
+    {
+     "pos": 5,
      "nombre": "Ismael, Terron",
      "goles": 2,
      "pj": 2
     },
     {
-     "pos": 5,
+     "pos": 6,
+     "nombre": "Mohamed, Rabah",
+     "goles": 2,
+     "pj": 8
+    },
+    {
+     "pos": 7,
      "nombre": "Pedro , Granado",
      "goles": 2,
      "pj": 4
     },
     {
-     "pos": 6,
-     "nombre": "Anas, Zaidi",
-     "goles": 1,
-     "pj": 2
-    },
-    {
-     "pos": 7,
+     "pos": 8,
      "nombre": "Ayman, Achnit",
      "goles": 1,
      "pj": 6
     },
     {
-     "pos": 8,
+     "pos": 9,
+     "nombre": "Mohamed , Aoulad Lemkadem",
+     "goles": 1,
+     "pj": 2
+    },
+    {
+     "pos": 10,
      "nombre": "Mohamed, Achnit",
      "goles": 1,
      "pj": 7
     },
     {
-     "pos": 9,
+     "pos": 11,
      "nombre": "Adrián , Quintana",
      "goles": 0,
      "pj": 3
     },
     {
-     "pos": 10,
+     "pos": 12,
      "nombre": "Alvaro , Castro",
      "goles": 0,
      "pj": 7
     },
     {
-     "pos": 11,
+     "pos": 13,
      "nombre": "Imran, Maali",
      "goles": 0,
-     "pj": 8
-    },
-    {
-     "pos": 12,
-     "nombre": "Mahdi, Bakkali",
-     "goles": 0,
-     "pj": 1
-    },
-    {
-     "pos": 13,
-     "nombre": "Mario , De Cristo",
-     "goles": 0,
-     "pj": 5
+     "pj": 9
     },
     {
      "pos": 14,
-     "nombre": "Mohamed , Aoulad Lemkadem",
+     "nombre": "Mahdi, Bakkali",
      "goles": 0,
-     "pj": 1
+     "pj": 2
     },
     {
      "pos": 15,
-     "nombre": "Mohamed, Rabah",
+     "nombre": "Mario , De Cristo",
      "goles": 0,
-     "pj": 7
+     "pj": 5
     },
     {
      "pos": 16,
@@ -2429,9 +2429,106 @@
    ]
   },
   {
+   "idequipo": "5723989227850",
+   "equipo": "JORHINTON FC",
+   "pos": 9,
+   "scorers": [
+    {
+     "pos": 1,
+     "nombre": "Borja, Andres",
+     "goles": 7,
+     "pj": 4
+    },
+    {
+     "pos": 2,
+     "nombre": "Eduardo, Rey",
+     "goles": 5,
+     "pj": 8
+    },
+    {
+     "pos": 3,
+     "nombre": "Miguel, Muñoz",
+     "goles": 5,
+     "pj": 8
+    },
+    {
+     "pos": 4,
+     "nombre": "Siro, Ibargoyen",
+     "goles": 5,
+     "pj": 6
+    },
+    {
+     "pos": 5,
+     "nombre": "Alfredo, Salinas",
+     "goles": 3,
+     "pj": 9
+    },
+    {
+     "pos": 6,
+     "nombre": "Hector, Tierraseca",
+     "goles": 3,
+     "pj": 8
+    },
+    {
+     "pos": 7,
+     "nombre": "Ivan, Sanchez",
+     "goles": 3,
+     "pj": 4
+    },
+    {
+     "pos": 8,
+     "nombre": "Tijani, Santillana",
+     "goles": 3,
+     "pj": 9
+    },
+    {
+     "pos": 9,
+     "nombre": "David, Rodriguez",
+     "goles": 2,
+     "pj": 2
+    },
+    {
+     "pos": 10,
+     "nombre": "Francisco Javier, Velazquez",
+     "goles": 2,
+     "pj": 8
+    },
+    {
+     "pos": 11,
+     "nombre": "Carlos, Perez",
+     "goles": 1,
+     "pj": 9
+    },
+    {
+     "pos": 12,
+     "nombre": "Daniel, Esteban",
+     "goles": 0,
+     "pj": 4
+    },
+    {
+     "pos": 13,
+     "nombre": "David, Villarreal",
+     "goles": 0,
+     "pj": 3
+    },
+    {
+     "pos": 14,
+     "nombre": "Marcos, Alvarez",
+     "goles": 0,
+     "pj": 8
+    },
+    {
+     "pos": 15,
+     "nombre": "Raul, Rodriguez",
+     "goles": 0,
+     "pj": 2
+    }
+   ]
+  },
+  {
    "idequipo": "2714575227850",
    "equipo": "DESCANSO FC",
-   "pos": 9,
+   "pos": 10,
    "scorers": [
     {
      "pos": 1,
@@ -2516,103 +2613,6 @@
      "nombre": "Rodrigo, Vargas",
      "goles": 0,
      "pj": 8
-    }
-   ]
-  },
-  {
-   "idequipo": "5723989227850",
-   "equipo": "JORHINTON FC",
-   "pos": 10,
-   "scorers": [
-    {
-     "pos": 1,
-     "nombre": "Siro, Ibargoyen",
-     "goles": 5,
-     "pj": 5
-    },
-    {
-     "pos": 2,
-     "nombre": "Borja, Andres",
-     "goles": 4,
-     "pj": 3
-    },
-    {
-     "pos": 3,
-     "nombre": "Eduardo, Rey",
-     "goles": 4,
-     "pj": 7
-    },
-    {
-     "pos": 4,
-     "nombre": "Miguel, Muñoz",
-     "goles": 4,
-     "pj": 7
-    },
-    {
-     "pos": 5,
-     "nombre": "Alfredo, Salinas",
-     "goles": 3,
-     "pj": 8
-    },
-    {
-     "pos": 6,
-     "nombre": "Ivan, Sanchez",
-     "goles": 3,
-     "pj": 4
-    },
-    {
-     "pos": 7,
-     "nombre": "David, Rodriguez",
-     "goles": 2,
-     "pj": 2
-    },
-    {
-     "pos": 8,
-     "nombre": "Francisco Javier, Velazquez",
-     "goles": 2,
-     "pj": 7
-    },
-    {
-     "pos": 9,
-     "nombre": "Hector, Tierraseca",
-     "goles": 2,
-     "pj": 7
-    },
-    {
-     "pos": 10,
-     "nombre": "Carlos, Perez",
-     "goles": 1,
-     "pj": 8
-    },
-    {
-     "pos": 11,
-     "nombre": "Tijani, Santillana",
-     "goles": 1,
-     "pj": 8
-    },
-    {
-     "pos": 12,
-     "nombre": "Daniel, Esteban",
-     "goles": 0,
-     "pj": 3
-    },
-    {
-     "pos": 13,
-     "nombre": "David, Villarreal",
-     "goles": 0,
-     "pj": 2
-    },
-    {
-     "pos": 14,
-     "nombre": "Marcos, Alvarez",
-     "goles": 0,
-     "pj": 7
-    },
-    {
-     "pos": 15,
-     "nombre": "Raul, Rodriguez",
-     "goles": 0,
-     "pj": 2
     }
    ]
   },
