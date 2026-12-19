@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:06:30+00:00",
+ "updated": "2026-12-19T20:01:17+01:00",
  "next_rival": {
   "name": "JORHINTON FC",
   "match_id": "245260",
@@ -114,6 +114,16 @@
   ],
   "last_results": [
    {
+    "date": "2026-12-19T20:00:00",
+    "home": "TANGER CF",
+    "away": "JORHINTON FC",
+    "score": [
+     0,
+     0
+    ],
+    "result": "E"
+   },
+   {
     "date": "2026-11-28T21:00:00",
     "home": "JORHINTON FC",
     "away": "DESCANSO FC",
@@ -150,16 +160,6 @@
     "score": [
      5,
      1
-    ],
-    "result": "D"
-   },
-   {
-    "date": "2026-10-24T22:00:00",
-    "home": "JORHINTON FC",
-    "away": "REAL RIF FC",
-    "score": [
-     3,
-     10
     ],
     "result": "D"
    }
@@ -917,8 +917,8 @@
     "fecha": "2026-12-19T20:00:00",
     "equipo1": "TANGER CF",
     "equipo2": "JORHINTON FC",
-    "goles": null,
-    "golesc": null,
+    "goles": 0,
+    "golesc": 0,
     "pabellon": "Pabellon Pau"
    },
    {
